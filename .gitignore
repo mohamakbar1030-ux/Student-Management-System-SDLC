@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# Database containing student records
+students.db
+
+# Environment secrets
+.env
+
+# VS Code settings
+.vscode/
